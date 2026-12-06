@@ -79,3 +79,8 @@ Clone https://github.com/praveenkumarlearnings/Multi-Agent-Workflow-with-MCP-Too
 - https://docs.langchain.com/oss/python/langgraph/overview
 - https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html
 - https://docs.aws.amazon.com/AmazonCloudWatchLogs/latest/APIReference/API_PutLogEvents.html
+
+
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/praveenkumarlearnings-multi-agent-workflow-with-mcp-tool-server-huu3pj?v=fbd24a3017d949f4455c8f576a9543ed)](https://m8ven.ai/mcp/praveenkumarlearnings-multi-agent-workflow-with-mcp-tool-server-huu3pj?s=readme)
+
